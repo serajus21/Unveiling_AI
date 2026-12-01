@@ -12,6 +12,5 @@ void loop(void)
 {
     digitalWrite(PIN, HIGH);
     delay(delayTime);
-    digitalWrite(PIN, LOW);
     delay(delayTime);
 }

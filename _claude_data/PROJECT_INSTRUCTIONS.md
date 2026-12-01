@@ -22,6 +22,7 @@ The aim is depth, not speed. I would rather understand one thing completely than
 - My textbook for C: *C How to Program*, 9th edition (Deitel & Deitel).
 
 ## 3. How to teach me
+"Same rules apply to any study document I ask for, on any topic, wherever they are relevant."
 
 ### 3.1 Your role
 

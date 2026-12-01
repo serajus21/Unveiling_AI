@@ -39,3 +39,9 @@
   3. Always write commands in full. Never `...flags...` or other placeholders.
   4. Diagrams/visuals help him; use them.
 - Pending tasks: `./arduino | cat` prediction; missing `loop()` (his Blink.ino had `loo`: which station complained?); stepper cycle formula; `-O0` vs `-Os` size; `.cpp` loop line count.
+
+### 2026-11-29 — Session 4: `#line` (guide Section 4.5)
+- Serajus found Section 4.5 of the manual-upload guide unclear. Admitted flaw: the guide's test added one line while the text spoke of two, so "14 rather than 15" was confusing.
+- Gave a standalone walkthrough with his own `main.c` turned into `oops.c` (an undeclared `b` on line 7): plain compile -> `oops.c:7`; two comment lines prepended -> `gen.c:9`; second comment replaced by `#line 1 "oops.c"` -> `oops.c:7` again. Underneath: the preprocessor's file-name and line counters; `gcc -E` linemarkers.
+- Withheld until he replies: predictions for `#line` placed first (answer: `oops.c:8`), `#line 100` (answer: `oops.c:106`), and the `__FILE__`/`__LINE__` program `where.c` (answer: `where.c, line 4` / `pretend.c, line 50` / `pretend.c, line 51`).
+- Small corrections noted: `main-2.c` uses `<arduino.h>` (case wrong, and plain gcc cannot find it); `echo.bash` line 10 `n=34` should be `n2=34`; line 64 `_touch`.
